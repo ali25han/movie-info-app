@@ -1,0 +1,20 @@
+ӨТЕ ҚАРАПАЙЫМ НҰСҚАУЛЫҚ
+
+1. GitHub сайтында аккаунт аш.
+2. New repository бас.
+3. Репозиторий аты: movie_info_app
+4. Create repository бас.
+5. Осы zip ішіндегі файлдарды түгел жаңа репозиторийге жүкте.
+6. Codemagic сайтына кір.
+7. GitHub арқылы login жаса.
+8. New project немесе Add application бас.
+9. GitHub-тағы movie_info_app репозиторийін таңда.
+10. codemagic.yaml detected болса, соны таңда.
+11. Start new build бас.
+12. Біраздан кейін Artifacts бөлімінде APK шығады.
+13. APK файлын телефонға жүктеп алып орнат.
+
+Егер қате шықса:
+- pubspec.yaml бар ма тексер
+- codemagic.yaml бар ма тексер
+- API key қойғаныңды тексер
